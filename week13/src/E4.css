@@ -1,0 +1,260 @@
+
+.e4-container {
+  width: 100%;
+  margin-top: 25px;
+  animation: exerciseFadeIn 0.4s ease;
+}
+
+.e4-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #dceaff;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(36, 91, 145, 0.08);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.e4-header {
+  margin-bottom: 28px;
+}
+
+.e4-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #397db8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.e4-header h2 {
+  margin-bottom: 10px;
+  color: #245b91;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+}
+
+.e4-header p {
+  color: #71839a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.e4-progress-section {
+  margin-bottom: 25px;
+  padding: 18px;
+  background: #f4f8ff;
+  border-radius: 14px;
+}
+
+.e4-progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #536b85;
+  font-size: 13px;
+}
+
+.e4-progress-info strong {
+  color: #245b91;
+}
+
+.e4-progress-track {
+  height: 9px;
+  overflow: hidden;
+  background: #dceaff;
+  border-radius: 20px;
+}
+
+.e4-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6ca9df, #245b91);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.e4-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.e4-skill-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px;
+  color: #536b85;
+  background: #f8fbff;
+  border: 1px solid #e1ebf7;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.e4-skill-option:hover {
+  border-color: #8bb8e3;
+  transform: translateY(-2px);
+}
+
+.e4-skill-option.selected {
+  color: #245b91;
+  background: #eaf4ff;
+  border-color: #8bb8e3;
+}
+
+.e4-skill-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.e4-custom-checkbox {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  color: white;
+  background: white;
+  border: 1.5px solid #b9cde2;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.e4-skill-option.selected .e4-custom-checkbox {
+  background: #397db8;
+  border-color: #397db8;
+}
+
+.e4-skill-option:focus-within {
+  outline: 2px solid #397db8;
+  outline-offset: 3px;
+}
+
+.e4-selected-section {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #e7eef7;
+}
+
+.e4-selected-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.e4-selected-heading h3 {
+  color: #245b91;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+}
+
+.e4-selected-heading span {
+  color: #7b91a9;
+  font-size: 12px;
+}
+
+.e4-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.e4-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  color: #245b91;
+  background: #eaf4ff;
+  border: 1px solid #cfe3f8;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.e4-tag button {
+  padding: 0;
+  color: #397db8;
+  background: transparent;
+  border: none;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.e4-empty {
+  padding: 18px;
+  color: #8a9bb0;
+  background: #f8fbff;
+  border: 1px dashed #cbdced;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.e4-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.e4-footer p {
+  color: #71839a;
+  font-size: 12px;
+}
+
+.e4-clear-button {
+  padding: 10px 18px;
+  color: #397db8;
+  background: #eaf4ff;
+  border: 1px solid #cfe3f8;
+  border-radius: 9px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.e4-clear-button:hover:not(:disabled) {
+  color: white;
+  background: #397db8;
+}
+
+.e4-clear-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+  .e4-card {
+    padding: 22px;
+  }
+
+  .e4-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .e4-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 400px) {
+  .e4-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
