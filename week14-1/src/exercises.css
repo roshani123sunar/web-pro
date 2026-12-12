@@ -1,0 +1,172 @@
+
+.task {
+  margin: 24px 0;
+  text-align: left;
+  padding: 22px;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+  align-items: stretch;
+}
+
+.split > * {
+  min-width: 0;
+}
+
+.split pre {
+  background: #e9f4fc;
+  color: #245b91;
+  border: 1px solid #d8eaff;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow: auto;
+  max-height: 380px;
+  margin: 0;
+}
+
+.split pre code {
+  white-space: pre;
+}
+
+.split > div {
+  background: #f5faff;
+  border: 1px solid #d8eaff;
+  border-radius: 12px;
+  padding: 18px;
+  min-height: 180px;
+  overflow-wrap: anywhere;
+}
+
+.split ul {
+  padding-left: 20px;
+  overflow-wrap: anywhere;
+}
+
+.split button {
+  background: #245b91;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.split input,
+.split select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 9px 12px;
+  margin: 8px 0;
+  border: 1px solid #b9d7f0;
+  border-radius: 8px;
+  font: inherit;
+  background: white;
+}
+
+@media (max-width: 760px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.explorer h3 {
+  color: #245b91;
+  margin-top: 0;
+}
+
+.explorer-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.explorer-form input {
+  flex: 1;
+}
+
+.explorer-loading {
+  text-align: center;
+  padding: 24px;
+  color: #245b91;
+}
+
+.spinner {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border: 3px solid #d8eaff;
+  border-top-color: #245b91;
+  border-radius: 50%;
+  animation: explorer-spin 0.8s linear infinite;
+}
+
+@keyframes explorer-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.explorer-error {
+  background: #fff0f0;
+  color: #a33;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 14px;
+}
+
+.explorer-toolbar {
+  margin: 18px 0;
+}
+
+.repo-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.repo-card {
+  padding: 14px;
+  border: 1px solid #d8eaff;
+  border-radius: 12px;
+  background: white;
+}
+
+.repo-card h4 {
+  margin: 0 0 8px;
+}
+
+.repo-card h4 a {
+  color: #245b91;
+  text-decoration: none;
+}
+
+.repo-card h4 a:hover {
+  text-decoration: underline;
+}
+
+.repo-card p {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #55718d;
+  font-size: 12px;
+}
+
+.explorer-hint {
+  color: #718ba5;
+  font-size: 13px;
+  margin-top: 20px;
+}
