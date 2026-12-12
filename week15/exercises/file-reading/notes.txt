@@ -1,0 +1,2 @@
+Hello from notes.txt
+This file is read two different ways.

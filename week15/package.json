@@ -1,0 +1,12 @@
+{
+  "name": "week15-node-tasks",
+  "version": "1.0.0",
+  "description": "Week 15 Node.js tasks: lab server, exercises, grade calculator (all in one project)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

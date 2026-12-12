@@ -1,0 +1,29 @@
+/* Only the extras that portfolio.css does not already provide.
+   Colors come from your theme: #23465d text, #315d78 accent, #c8dfed border, #eef6fc light blue. */
+.node-work__code {
+  margin: 14px 0 0;
+  padding: 10px;
+  background: #eef6fc;
+  color: #23465d;
+  border: 1px dashed #315d78;
+  border-radius: 10px;
+  font: 13px ui-monospace, Consolas, monospace;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+.node-work__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 14px 0 0;
+}
+.node-work__tech li {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 1px 10px;
+  color: #42677f;
+  background: #fff;
+  border: 1px solid #c8dfed;
+  border-radius: 20px;
+}

@@ -1,0 +1,60 @@
+{
+  "classAverage": 80.9,
+  "students": [
+    {
+      "name": "Alice",
+      "scores": [
+        95,
+        88,
+        92,
+        100
+      ],
+      "average": 93.75,
+      "grade": "A"
+    },
+    {
+      "name": "Bob",
+      "scores": [
+        72,
+        65,
+        80,
+        70
+      ],
+      "average": 71.75,
+      "grade": "C"
+    },
+    {
+      "name": "Chen",
+      "scores": [
+        85,
+        90,
+        78,
+        88
+      ],
+      "average": 85.25,
+      "grade": "B"
+    },
+    {
+      "name": "Dana",
+      "scores": [
+        55,
+        62,
+        48,
+        60
+      ],
+      "average": 56.25,
+      "grade": "F"
+    },
+    {
+      "name": "Eun",
+      "scores": [
+        100,
+        97,
+        99,
+        94
+      ],
+      "average": 97.5,
+      "grade": "A"
+    }
+  ]
+}
