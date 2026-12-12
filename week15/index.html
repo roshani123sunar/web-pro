@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 15 | Node.js - Roshani Sunar</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #eaf4ff;
+  color: #23465d;
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 18px 8%;
+  border-bottom: 1px solid #d8eaff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: #245b91;
+}
+
+nav a {
+  text-decoration: none;
+  color: #315d78;
+  margin-left: 18px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #2876a6;
+}
+
+.container {
+  width: 88%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 15px 45px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 6vw, 52px);
+  color: #245b91;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 15px auto;
+  color: #647786;
+}
+
+.tag {
+  display: inline-block;
+  background: white;
+  color: #2876a6;
+  border: 1px solid #c8dfed;
+  border-radius: 30px;
+  padding: 5px 15px;
+  font-size: 13px;
+  margin: 5px;
+}
+
+section {
+  padding: 35px 0;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: #245b91;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #d8eaff;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 5px 18px rgba(36, 91, 145, .06);
+}
+
+.card h3 {
+  color: #315d78;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #647786;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.card a, .back {
+  color: #2876a6;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a:hover, .back:hover {
+  text-decoration: underline;
+}
+
+pre {
+  background: #eef6fc;
+  border: 1px solid #d8eaff;
+  padding: 14px;
+  border-radius: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-size: 13px;
+  color: #315d78;
+  margin-top: 12px;
+}
+
+details {
+  margin-top: 12px;
+}
+
+summary {
+  color: #2876a6;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+footer {
+  text-align: center;
+  background: white;
+  padding: 25px;
+  margin-top: 40px;
+  color: #718391;
+}
+
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav a { margin: 5px; }
+  .container { width: 92%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Roshani's Portfolio</div>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="#lab">Lab</a>
+    <a href="#exercises">Exercises</a>
+    <a href="#calculator">Challenge</a>
+    <a href="#personal">Personal Page</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <span class="tag">WEB PROGRAMMING · WEEK 15</span>
+  <h1>Node.js Projects</h1>
+  <p>
+    Exploring server-side JavaScript, Node.js modules, file systems,
+    HTTP servers, npm and practical programming exercises.
+  </p>
+  <span class="tag">Node.js</span>
+  <span class="tag">CommonJS</span>
+  <span class="tag">File System</span>
+  <span class="tag">HTTP</span>
+  <span class="tag">npm</span>
+</div>
+
+<div class="container">
+
+<section id="lab">
+  <h2 class="section-title">01. Node.js Server Lab</h2>
+  <div class="card">
+    <h3>Simple HTTP Server</h3>
+    <p>
+      Created an HTTP server using Node.js core modules.
+      The server demonstrates routing, JSON responses,
+      file reading and handling unavailable routes.
+    </p>
+    <pre>npm install
+npm start
+
+Server: http://localhost:3000
+Tasks:  http://localhost:3000/tasks</pre>
+
+    <details>
+      <summary>View server routes</summary>
+      <pre>GET /       → Welcome
+GET /time   → Current time in JSON
+GET /data   → Reads data.json
+GET /tasks  → Complete tasks page
+Other paths → 404 Not Found</pre>
+    </details>
+
+    <a href="./server.js" target="_blank">View server.js →</a>
+  </div>
+</section>
+
+<section id="exercises">
+  <h2 class="section-title">02. Practice Exercises</h2>
+  <div class="grid">
+
+    <article class="card">
+      <h3>Exercise 1: File Reading</h3>
+      <p>
+        Compared synchronous and asynchronous file reading
+        using readFileSync() and readFile().
+      </p>
+      <pre>readFileSync()
+readFile(callback)</pre>
+      <a href="./exercises/file-reading/compare.js" target="_blank">View JavaScript →</a>
+      <br>
+      <a href="./exercises/file-reading/notes.txt" target="_blank">View notes →</a>
+    </article>
+
+    <article class="card">
+      <h3>Exercise 2: CommonJS Modules</h3>
+      <p>
+        Created a reusable math module and imported
+        functions using require().
+      </p>
+      <pre>add(3, 4)      = 7
+multiply(3, 4) = 12
+subtract(9, 4) = 5</pre>
+      <a href="./exercises/commonjs/math-utils.js" target="_blank">View math module →</a>
+      <br>
+      <a href="./exercises/commonjs/module-demo.js" target="_blank">View module demo →</a>
+    </article>
+
+    <article class="card">
+      <h3>Exercise 3: List Files</h3>
+      <p>
+        Used fs/promises, path.join() and fs.stat()
+        to list regular files and calculate their total size.
+      </p>
+      <pre>fs.readdir()
+fs.stat()
+path.join()</pre>
+      <a href="./exercises/list-files/list-files.js" target="_blank">View JavaScript →</a>
+    </article>
+
+    <article class="card">
+      <h3>Exercise 4: Gitignore</h3>
+      <p>
+        Practiced ignoring unnecessary and private
+        files in a Node.js project.
+      </p>
+      <pre>node_modules/
+.env
+.DS_Store</pre>
+      <a href="./exercises/gitignore/ANSWER.md" target="_blank">View explanation →</a>
+      <br>
+      <a href="./exercises/gitignore/.gitignore" target="_blank">View .gitignore →</a>
+    </article>
+
+  </div>
+</section>
+
+<section id="calculator">
+  <h2 class="section-title">03. Practice Challenge</h2>
+  <div class="card">
+    <h3>Student Grade Calculator CLI</h3>
+    <p>
+      Developed a command-line program that reads student scores
+      from JSON, calculates averages, assigns letter grades
+      and saves the results in another JSON file.
+    </p>
+
+    <pre>Name      Average  Grade
+--------  -------  -----
+Alice       93.75      A
+Bob         71.75      C
+Chen        85.25      B
+Dana        56.25      F
+Eun         97.50      A
+
+Class average: 80.9</pre>
+
+    <details>
+      <summary>View grading rules</summary>
+      <pre>90 and above → A
+80 and above → B
+70 and above → C
+60 and above → D
+Below 60     → F</pre>
+    </details>
+
+    <a href="./grade-calculator/grades.js" target="_blank">View calculator code →</a>
+    <br>
+    <a href="./grade-calculator/students.json" target="_blank">View student data →</a>
+    <br>
+    <a href="./grade-calculator/grades.json" target="_blank">View calculated results →</a>
+  </div>
+</section>
+
+<section id="personal">
+  <h2 class="section-title">04. Personal Page</h2>
+  <div class="card">
+    <h3>Node.js Work</h3>
+    <p>
+      A personal React portfolio section showcasing
+      my Node.js server, grade calculator and
+      practice exercises.
+    </p>
+    <a href="./personal-page/NodeWork.jsx" target="_blank">View React component →</a>
+    <br>
+    <a href="./personal-page/NodeWork.css" target="_blank">View CSS →</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">05. Project Information</h2>
+  <div class="card">
+    <p><strong>Course:</strong> Web Programming K0126_002</p>
+    <p><strong>Week:</strong> 15</p>
+    <p><strong>Student:</strong> Roshani Sunar</p>
+    <p><strong>Main Topic:</strong> Node.js</p>
+    <a href="./README.md" target="_blank">View project README →</a>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+  © 2026 Roshani Sunar | Gachon University
+  <br>
+  Web Programming · Week 15
+</footer>
+
+</body>
+</html>
